@@ -26,7 +26,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/[YOUR-USERNAME]/word-count.git
-cd c-word-count
+cd word-count
 ```
 
 Compile the program using Make:
